@@ -1,81 +1,256 @@
-[![](https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Juwon%20Choi&fontSize=60&animation=fadeIn)](https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Juwon%20Choi&fontSize=60&animation=fadeIn)
-[![Profile Views](https://komarev.com/ghpvc/?username=joonieee0623&color=blueviolet&style=flat-square)](https://github.com/joonieee0623)
+<div align="center">
 
-### 🙋‍♂️ About Me
+# JUWON CHOI
 
-안녕하세요! **전산세무회계 8년** 경력을 바탕으로
-**데이터·AI 서비스 개발** 분야로 전환 중인 **최주원**입니다. 🚀
+### AI & Physical AI Developer
 
-- 💡 **도메인 강점**: 8년간 숫자·데이터를 정확하게 다뤄 온 습관, 실무에서 다져진 커뮤니케이션·협업 역량
-- 🎯 **목표**: 데이터와 LLM을 활용해 사람의 실제 문제를 해결하는 AI 서비스를 설계·구현하는 역량 확보
-- 🔍 **관심 분야**: RAG, AI 에이전트, 백엔드(API·DB 설계)
-- ⏱️ **몰입 기간**: `2026.08 ~ 2027.01` (짧은 기간 동안 강도 높은 몰입 학습 진행 중!)
-- 📜 **자격증 목표**: DAsP ✅· SQLD (2026 하반기) → 정보처리기사 (2027 상반기)
+**Artificial Intelligence · Robotics · Software Engineering**
 
----
+인공지능과 현실 세계를 연결하는 기술을 탐구합니다.
 
-### 🛠️ Tech Stack
+![Physical AI](https://img.shields.io/badge/Physical_AI-2563EB?style=for-the-badge)
+![Robotics](https://img.shields.io/badge/Robotics-1E293B?style=for-the-badge&logo=ros&logoColor=white)
+![DAsP](https://img.shields.io/badge/Certified-DAsP-0F766E?style=for-the-badge)
 
-#### Languages & Data Analysis
+[![GitHub](https://img.shields.io/badge/GitHub-joonieee0623-181717?style=flat-square&logo=github)](https://github.com/joonieee0623)
+[![Repositories](https://img.shields.io/badge/Repositories-2563EB?style=flat-square&logo=github)](https://github.com/joonieee0623?tab=repositories)
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/joonieee0623)
-[![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://github.com/joonieee0623)
-[![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://github.com/joonieee0623)
-[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)](https://github.com/joonieee0623)
-[![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)](https://github.com/joonieee0623)
-
-#### Databases
-
-[![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)](https://github.com/joonieee0623)
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://github.com/joonieee0623)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://github.com/joonieee0623)
-
-#### Web
-
-[![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)](https://github.com/joonieee0623)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://github.com/joonieee0623)
-[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://github.com/joonieee0623)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/joonieee0623)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://github.com/joonieee0623)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/joonieee0623)
-[![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-4B8BBE?style=for-the-badge&logo=python&logoColor=white)](https://github.com/joonieee0623)
-[![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=json&logoColor=white)](https://github.com/joonieee0623)
-
-#### AI & LLM
-
-[![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/joonieee0623)
-[![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://github.com/joonieee0623)
-[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://github.com/joonieee0623)
-
-#### Tools & VCS
-
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://github.com/joonieee0623)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/joonieee0623)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joonieee0623)
-[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://github.com/joonieee0623)
-[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://github.com/joonieee0623)
+</div>
 
 ---
 
-### 📂 Projects
+## 01. About Me
 
-#### 🧳 모아트립 (moa_trip) — `2026.09`
-공공데이터(한국관광공사·기상청) 기반 여행 정보·일정 플랫폼 | Django 팀 프로젝트 (4인)
+> AI 기술을 실제 환경에 적용하고, 소프트웨어와 물리적 시스템을 연결하는 개발자를 목표로 하고 있습니다.
 
-- **담당**: DB 모델링(ERD·Django 모델), 여행 일정 플래너, 후기·즐겨찾기, 관광지 탐색 필터, 회원가입, 마이페이지
-- **Stack**: Python · Django · MariaDB · TourAPI · 기상청 API
-- 📄 [프로젝트 요약](https://github.com/joonieee0623/Practice/tree/main/Projects/moa_trip) · 🔗 [팀 저장소](https://github.com/SOO-Team2/moa_trip)
+웹 애플리케이션 개발부터 LLM 기반 AI 서비스 구축 및 클라우드 배포까지 경험했으며, 현재는 ROS2 기반 로봇 제어와 자율주행 분야로 기술 역량을 확장하고 있습니다.
 
-#### 📝 합격 메이트 — `2026.10 ~ 진행 중`
-LLM 기반 AI 자소서 첨삭·면접 코치 서비스 | 팀 프로젝트
+- **Current Focus** — Physical AI, Robotics, Computer Vision
+- **Experience** — AI Service, Backend, Cloud Deployment
+- **Leadership** — ROS2 로봇 팀 프로젝트 팀장
+- **Engineering** — 문제 분석, 시스템 구현, 기술 문서화
 
-- **담당**: 자소서 파트 전체 — 화면(React)과 백엔드(FastAPI), OpenAI API 프롬프트 설계·생성 기능
-- **Stack**: React · FastAPI · PostgreSQL(pgvector) · OpenAI API · Docker
+단순한 기능 구현을 넘어 기술의 동작 원리를 이해하고, 실제 문제를 해결할 수 있는 시스템을 개발하고자 합니다.
 
 ---
 
-### 🟩 Contribution Graph
+## 02. Featured Projects
 
-[![](https://github-readme-activity-graph.vercel.app/graph?username=joonieee0623&theme=react-dark&bg_color=0D1117)](https://github.com/joonieee0623)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-매일의 학습 기록 ➡️ [**Practice Repository 바로가기**](https://github.com/joonieee0623/Practice)
+### 🤖 AMR Robotics System
+
+![Status](https://img.shields.io/badge/Status-In_Progress-EAB308)
+![Role](https://img.shields.io/badge/Role-Team_Leader-2563EB)
+
+**ROS2 기반 자율이동로봇 팀 프로젝트**
+
+SLAM과 로봇 제어 기술을 활용한 자율이동로봇 시스템 개발
+
+**주요 활동**
+
+- SLAM 기반 지도 생성
+- 지도 좌표 추출 및 검증
+- 로봇 제어 및 자율주행 학습
+- 팀 프로젝트 기술 문서 관리
+- 팀원 간 기술 지식 공유
+
+**Tech Stack**
+
+`ROS2` `Python` `SLAM` `LanderPi`
+
+</td>
+<td width="50%" valign="top">
+
+### 👁️ AI Object Detection
+
+![Status](https://img.shields.io/badge/Status-Planned-64748B)
+![Type](https://img.shields.io/badge/Type-Personal_Project-2563EB)
+
+**AI 영상 객체 탐지 및 모니터링 시스템**
+
+영상 데이터를 활용한 컴퓨터 비전 기반 객체 탐지 시스템
+
+**구현 목표**
+
+- 영상 데이터 입력 및 처리
+- YOLO 기반 객체 탐지
+- 탐지 결과 시각화
+- 영상 모니터링 시스템 구현
+- 객체 탐지 결과 검증
+
+**Planned Tech Stack**
+
+`Python` `YOLO` `OpenCV`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 LLM & RAG AI Service
+
+![Status](https://img.shields.io/badge/Status-Completed-059669)
+![Type](https://img.shields.io/badge/Type-Team_Project-2563EB)
+
+**LLM과 RAG 기반 AI 서비스**
+
+사용자 질의에 대응하는 AI 서비스 개발
+
+**주요 프로젝트 경험**
+
+- LLM 기반 AI 서비스 구현
+- RAG 기반 정보 검색 및 응답
+- FastAPI 기반 서비스 개발
+
+**Tech Stack**
+
+`Python` `FastAPI` `LLM` `RAG`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 Travel Web Service
+
+![Status](https://img.shields.io/badge/Status-Completed-059669)
+![Type](https://img.shields.io/badge/Type-Team_Project-2563EB)
+
+**Django 기반 여행 웹 서비스**
+
+여행 관련 기능을 제공하는 웹 애플리케이션 개발
+
+**주요 프로젝트 경험**
+
+- 웹 애플리케이션 개발
+- Backend 시스템 구현
+- 데이터베이스 연동
+
+**Tech Stack**
+
+`Python` `Django`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 03. Technical Skills
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 AI & Robotics
+
+![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat-square&logo=ros&logoColor=white)
+![SLAM](https://img.shields.io/badge/SLAM-334155?style=flat-square)
+![LLM](https://img.shields.io/badge/LLM-7C3AED?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-8B5CF6?style=flat-square)
+
+- LLM 기반 AI 서비스
+- RAG 기반 정보 검색 및 응답
+- ROS2 기반 로봇 제어 학습
+- SLAM 지도 생성 및 검증
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 Programming & Data
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+
+- Python 프로그래밍
+- SQL 및 데이터베이스 활용
+- 데이터 분석 및 가공
+- 데이터 시각화
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ Backend & Database
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+
+- 웹 애플리케이션 개발
+- API 기반 서비스 개발
+- 데이터베이스 연동
+
+</td>
+<td width="50%" valign="top">
+
+### ☁️ Infrastructure & Tools
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
+![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
+
+- AWS 클라우드 배포
+- Git 기반 버전 관리
+- 프로젝트 협업
+- 기술 문서화
+
+</td>
+</tr>
+</table>
+
+---
+
+## 04. Certifications
+
+![DAsP](https://img.shields.io/badge/DAsP-Data_Architecture_Semi--Professional-0F766E?style=for-the-badge)
+
+| 자격증 | 발급기관 | 취득일 |
+| :--- | :--- | :---: |
+| 데이터아키텍처 준전문가 (DAsP) | 한국데이터산업진흥원(K-DATA) | 2026.10.08 |
+
+---
+
+## 05. Currently Working On
+
+### Development Roadmap
+
+| Domain | Focus | Status |
+| :--- | :--- | :--- |
+| Robotics | ROS2 기반 로봇 제어 | 🟡 진행 중 |
+| Autonomous Navigation | SLAM 및 자율주행 | 🟡 진행 중 |
+| Computer Vision | YOLO 기반 객체 탐지 | ⚪ 개발 예정 |
+| Physical AI | AI와 로봇 시스템 연계 | ⚪ 학습 목표 |
+
+### Engineering Principles
+
+- **Problem Solving** — 문제의 원인을 파악하고 해결 방법을 검증합니다.
+- **Documentation** — 기술 학습과 문제 해결 과정을 기록합니다.
+- **Collaboration** — 팀원과 기술적 지식 및 경험을 공유합니다.
+- **Continuous Learning** — 학습한 기술을 실제 프로젝트에 적용합니다.
+
+---
+
+<div align="center">
+
+### GitHub Activity
+
+[![Repositories](https://img.shields.io/badge/Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joonieee0623?tab=repositories)
+[![Contributions](https://img.shields.io/badge/Contributions-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joonieee0623#contribution-activity)
+
+---
+
+### Learn · Build · Solve · Improve
+
+**Artificial Intelligence × Robotics × Software Engineering**
+
+기술을 배우고, 구현하고, 문제를 해결하며 성장합니다.
+
+</div>
